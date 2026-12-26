@@ -1,5 +1,8 @@
 ## Hi there 👋
-
+I am Lohith , I am interested in financial engineering , Investment Management , Quantitative Finance , Product development .
+You can reachout to me 
+Email - lohithku6@gmail.com 
+Linkedin - https://www.linkedin.com/in/lohith-k-u-/
 <!--
 **Lohith-K-U/lohith-K-U** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
